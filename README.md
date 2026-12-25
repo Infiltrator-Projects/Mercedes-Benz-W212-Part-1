@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W212 · Part 1](previewimage.png)
 
+## History
+
+In January 2009 Mercedes-Benz presented the W212, the fourth generation to carry the E-Class name. Its four headlamps had acquired sharp corners, and a pronounced curve over each rear wheel recalled the separate rear wings suggested by the Ponton saloons of the 1950s.
+
+The **W212** introduced Attention Assist, which monitored changes in driving behaviour during long journeys and could suggest a rest break. The engine range also began to change. Alongside the familiar petrol and diesel saloons, the E 300 BlueTEC Hybrid paired a four-cylinder diesel with an electric motor.
+
+The 2013 facelift brought the most visible change of the generation. Two separate lamps on each side gave way to a single housing, with the lighting elements inside preserving the four-eyed appearance. At the top of the range, the E 63 AMG S 4MATIC combined a 430 kW twin-turbocharged V8 with an all-wheel-drive system that favoured the rear wheels.
+
 ## Installation
 
 1. [Download 900000212.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W212-Part-1/raw/refs/heads/main/production/900000212.zip).
